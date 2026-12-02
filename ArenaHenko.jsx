@@ -128,6 +128,7 @@ const SHOWS_DATA = [
   {
     id: 'show_u2',
     name: 'U2 - THE GREATEST SHOW ON EARTH',
+    salesUrl: 'https://vendas.camarotearenahenko.com.br/',
     date: '10, 12, 14 e 16/03/2027 • 21h',
     image: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/U2_in_London_%2835012585704%29.jpg?width=1200',
     imageCredit: 'Foto: U2start / CC BY 2.0',
@@ -667,7 +668,7 @@ const App = () => {
                 <span className={`${currentVenue.accentClass} text-[11px] font-black uppercase tracking-[0.4em] mb-3 block italic`}>{show.date} • MorumBIS</span>
                 <h3 className="text-3xl font-black uppercase mb-4 italic text-white leading-none">{show.name}</h3>
                 <p className="text-gray-500 text-sm font-normal mb-8 leading-relaxed italic pr-4">{show.desc}</p>
-                <button onClick={() => window.open(getWaLink(`Olá! Gostaria de consultar disponibilidade de camarote e condições de hospitalidade para ${show.name} (${show.date}). Entendo que a disponibilidade está sujeita a confirmação.`))} className={`text-[11px] font-black uppercase tracking-widest flex items-center gap-3 text-white transition-colors hover:${currentVenue.accentClass}`}><ArrowRight size={18} /> Consultar Disponibilidade</button>
+                <button onClick={() => window.open(show.salesUrl || getWaLink(`Olá! Gostaria de consultar disponibilidade de camarote e condições de hospitalidade para ${show.name} (${show.date}). Entendo que a disponibilidade está sujeita a confirmação.`), '_blank', 'noopener,noreferrer')} className={`text-[11px] font-black uppercase tracking-widest flex items-center gap-3 text-white transition-colors hover:${currentVenue.accentClass}`}><ArrowRight size={18} /> Consultar Disponibilidade</button>
               </div>
             ))}
           </div>
