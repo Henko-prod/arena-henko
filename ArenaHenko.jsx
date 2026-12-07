@@ -110,6 +110,7 @@ const SHOWS_DATA = [
   { 
     id: 'show_buteco', 
     name: 'O MAIOR BUTECO DO MUNDO', 
+    salesUrl: 'https://vendas.camarotearenahenko.com.br/evento/buteco-do-gusttavo-lima',
     date: '12/12/2026', 
     image: 'https://i.imgur.com/9x3iz4o.png', 
     desc: 'A maior experiência sertaneja do Brasil com open bar premium e vista privilegiada.',
@@ -118,6 +119,7 @@ const SHOWS_DATA = [
   {
     id: 'show_foo_fighters',
     name: 'FOO FIGHTERS - TAKE COVER TOUR',
+    salesUrl: 'https://vendas.camarotearenahenko.com.br/evento/foo-fighters',
     date: '20/02/2027 • 20h',
     image: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Foo_Fighters_-_Rock_am_Ring_2018-5550.jpg?width=1200',
     imageCredit: 'Foto: Andreas Lawen / CC BY-SA 4.0',
